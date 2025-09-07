@@ -1,3 +1,9 @@
+> [!NOTE]
+> Moved to [codeberg.org/rosvall/makita-lxt-protocol](https://codeberg.org/rosvall/makita-lxt-protocol)
+>
+> For reasons given [here](https://github.com/rosvall/goodbye-github)
+
+
 # Notes on how to communicate with Makita 18V batteries
 
 Makita LXT 18V batteries feature various types of battery management systems, that keeps track of cell voltage, temperature, state of charge, overload, undervoltage, which can be read out. This data can be read out through the yellow connector on the batteries.
